@@ -86,10 +86,13 @@
                     at Amazon.
                 </p>
                 <p>
-                    At AWS, I contribute to agent evaluation systems for production agentic AI, including
-                    <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html" target="_blank">AgentCore Evaluation</a>
-                    and
-                    <a href="https://aws.amazon.com/blogs/machine-learning/multimodal-evaluators-mllm-as-a-judge-for-image-to-text-tasks-in-strands-evals/" target="_blank">Multimodal Evaluators</a>.
+                    At AWS, I lead the training and development of
+                    <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">Strands Decider v2</a>,
+                    open, calibrated decision models that power the evaluators in
+                    <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html" target="_blank">AgentCore Evaluation</a>.
+                    I also contributed
+                    <a href="https://aws.amazon.com/blogs/machine-learning/multimodal-evaluators-mllm-as-a-judge-for-image-to-text-tasks-in-strands-evals/" target="_blank">Multimodal Evaluators</a>
+                    to Strands Evals.
                     Previously at Amazon Core Search, I contributed to
                     <a href="https://www.aboutamazon.com/news/retail/search-image-amazon-lens-live-shopping-rufus" target="_blank">Amazon Lens Live</a>
                     through multimodal retrieval, result verification, and MLLM-based re-ranking. During my internship,
@@ -109,6 +112,24 @@
             <section id="products">
                 <h2>Products</h2>
                 <div class="product-grid">
+                    <article class="product-card product-card--wide">
+                        <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">
+                            <img class="product-image" src="publications/thumbnails/blog_strands_decider_v2.png" alt="Introducing Strands Decider v2: open, calibrated system one models">
+                        </a>
+                        <div class="product-body">
+                            <div class="product-kicker">AWS Agentic AI · Open-weight models</div>
+                            <h3><a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">Strands Decider</a></h3>
+                            <p>Lead the training and development of Strands Decider v2, open "system one" decision models that choose among options with calibrated confidence in a single forward pass. v2 (Gemma 4, E2B&ndash;31B, Apache-2.0) raises the average score across six text benchmarks from 70.0 to 82.1, cuts expected calibration error from 0.062 to 0.027, and extends decisions to images and video.</p>
+                            <div class="product-links">
+                                <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">v2 Blog</a>
+                                <a href="https://huggingface.co/StrandsAgents" target="_blank">Hugging Face</a>
+                                <a href="https://github.com/strands-labs/strands-decider" target="_blank">GitHub</a>
+                                <a href="https://strandsagents.com/docs/labs/strands-decider/overview/" target="_blank">Docs</a>
+                                <a href="https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/" target="_blank">Amazon Case Study</a>
+                            </div>
+                        </div>
+                    </article>
+
                     <article class="product-card">
                         <div class="product-logo-card">
                             <img src="assets/img/logos/aws.svg" alt="AWS">
@@ -116,7 +137,7 @@
                         <div class="product-body">
                             <div class="product-kicker">AWS Agentic AI</div>
                             <h3><a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html" target="_blank">AgentCore Evaluation</a></h3>
-                            <p>Core contributor to AgentCore Evaluation; co-led first-party evaluation model training and evaluation for agent evaluation.</p>
+                            <p>Core contributor to AgentCore Evaluation; lead the training and development of Strands Decider v2, the first-party decision models behind its evaluators.</p>
                             <div class="product-links">
                                 <a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank">AgentCore</a>
                                 <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html" target="_blank">Docs</a>
@@ -173,8 +194,9 @@
                                 <div class="role-meta"><span class="place">Santa Clara, CA</span><br>Oct 2025 – Present</div>
                             </div>
                             <ul>
+                                <li>Lead the training and development of <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">Strands Decider v2</a>, open-weight decision models (E2B&ndash;31B).</li>
+                                <li>Strands Decider powers the first-party evaluators in AgentCore Evaluation.</li>
                                 <li>Core contributor for Multimodal Evaluators in <a href="https://aws.amazon.com/blogs/machine-learning/multimodal-evaluators-mllm-as-a-judge-for-image-to-text-tasks-in-strands-evals/" target="_blank">Strands Evals</a> and AgentCore Evaluation.</li>
-                                <li>Co-led first-party evaluation model training and evaluation for agent evaluation.</li>
                                 <li>Co-authored a <a href="https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/" target="_blank">guide to decision-model evaluation with AgentCore Evaluations</a>, including validation against human labels and realistic agent traffic.</li>
                             </ul>
                         </div>
@@ -226,6 +248,7 @@
                             <div class="pub-badges"><span class="pub-venue">EACL 2027 Findings</span></div>
                             <div class="pub-links">
                                 <a href="https://arxiv.org/abs/2511.22843" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
+                                <a href="publications/bibtex/eacl_27_retina.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
                             </div>
                         </div>
                     </li>
@@ -423,6 +446,19 @@
 
                 <p class="pub-group-title" id="technical-blog">Technical Blog</p>
                 <ul class="publication-list">
+                    <li class="publication">
+                        <img class="pub-thumb" src="publications/thumbnails/blog_strands_decider_v2.png" alt="">
+                        <div class="pub-body">
+                            <span class="pub-title"><a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">Introducing Strands Decider v2: Open, Calibrated System One Models</a></span>
+                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Kang Zhou, Xiangyi Chen, Fabio Nonato de Paula, Jonathan Buck, Nicholas Clegg, Haibo Ding, Mike Chambers</div>
+                            <div class="pub-badges"><span class="pub-venue">Strands Blog</span><span class="pub-note">Nov 2026</span></div>
+                            <div class="pub-links">
+                                <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank"><i class="fas fa-pen-nib"></i> Strands Blog</a>
+                                <a href="https://huggingface.co/StrandsAgents" target="_blank"><i class="fas fa-cube"></i> Models</a>
+                                <a href="https://github.com/strands-labs/strands-decider" target="_blank"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </li>
                     <li class="publication">
                         <img class="pub-thumb" src="publications/thumbnails/blog_agentcore_decision_models.png" alt="">
                         <div class="pub-body">
