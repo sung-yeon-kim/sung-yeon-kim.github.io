@@ -563,6 +563,14 @@ body.dark-mode .product-card{ background:#151a20; }
   text-decoration:none;
 }
 
+.blog-series-heading{ margin:0 0 .75rem; }
+.blog-series-list{ list-style:none; padding:0; margin:0; }
+.blog-series-entry + .blog-series-entry{
+  margin-top:.9rem;
+  padding-top:.9rem;
+  border-top:1px solid var(--border-color);
+}
+
 /* ---------- Awards ---------- */
 .award-list{ list-style:none; padding:0; margin:0; }
 .award-list li{
