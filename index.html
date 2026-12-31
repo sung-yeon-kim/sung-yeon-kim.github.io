@@ -26,8 +26,8 @@
         } catch (_) {}
     </script>
 
-    <!-- Site stylesheet -->
-    <link href="css/main.css" rel="stylesheet" />
+    <!-- Bump the asset version when the homepage CSS or JavaScript changes. -->
+    <link href="css/main.css?v=20261231" rel="stylesheet" />
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -39,14 +39,20 @@
             <div class="masthead__menu">
                 <nav aria-label="Main navigation">
                     <ul class="visible-links">
-                        <li><a href="#about">About</a></li>
                         <li><a href="#technical-blog">Writing</a></li>
                         <li><a href="#products">Products</a></li>
-                        <li><a href="#experience">Experience</a></li>
                         <li><a href="#publications">Publications</a></li>
-                        <li><a href="#education">Education</a></li>
-                        <li><a href="#awards">Awards</a></li>
                         <li><a href="Sungyeon_CV.pdf">CV</a></li>
+                        <li>
+                            <details class="nav-more">
+                                <summary>More</summary>
+                                <ul>
+                                    <li><a href="#experience">Experience</a></li>
+                                    <li><a href="#education">Education</a></li>
+                                    <li><a href="#awards">Awards</a></li>
+                                </ul>
+                            </details>
+                        </li>
                     </ul>
                 </nav>
                 <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
@@ -70,37 +76,12 @@
                         <h1 class="hero-name">Sungyeon Kim</h1>
                         <p class="hero-role">Applied Scientist <span aria-hidden="true">&middot;</span> AWS Agentic AI</p>
                     </div>
-                    <img class="hero-portrait" src="assets/img/profile2.png" alt="Sungyeon Kim" width="104" height="116">
+                    <img class="hero-portrait" src="assets/img/profile2.png" alt="Sungyeon Kim" width="88" height="98">
                 </div>
                 <p>
                     I am an Applied Scientist at AWS Agentic AI, where I work on
                     <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html" target="_blank">AgentCore Evaluation</a>
-                    and <a href="https://github.com/strands-agents" target="_blank">Strands Agents</a>. I received my Ph.D. in
-                    Computer Science and Engineering from <a href="https://www.postech.ac.kr/eng/" target="_blank">POSTECH</a>,
-                    advised by Prof. <a href="http://cvlab.postech.ac.kr/~suhakwak/" target="_blank">Suha Kwak</a>.
-                    During my Ph.D., I collaborated with <a href="https://www.di.ens.fr/~laptev/" target="_blank">Ivan Laptev</a>.
-                    I also interned under and closely worked with <a href="https://de3ug.github.io/" target="_blank">Douglas Gray</a>
-                    at Amazon.
-                </p>
-                <p>
-                    At AWS, I lead the training and development of
-                    <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">Strands Decider v2</a>,
-                    open, calibrated decision models for agents.
-                    I also contributed
-                    <a href="https://aws.amazon.com/blogs/machine-learning/multimodal-evaluators-mllm-as-a-judge-for-image-to-text-tasks-in-strands-evals/" target="_blank">Multimodal Evaluators</a>
-                    to Strands Evals.
-                    Previously at Amazon Core Search, I contributed to
-                    <a href="https://www.aboutamazon.com/news/retail/search-image-amazon-lens-live-shopping-rufus" target="_blank">Amazon Lens Live</a>
-                    through multimodal retrieval, result verification, and MLLM-based re-ranking. During my internship,
-                    I developed <a href="https://arxiv.org/abs/2503.19868" target="_blank">GENIUS</a>, a generative retrieval
-                    framework for universal multimodal search.
-                </p>
-                <p>
-                    My goal is to build practical AI systems that are useful and reliable in real-world settings.
-                    My research focuses on reliable agentic AI systems, agent evaluation, agentic retrieval,
-                    multimodal retrieval, MLLM-based retrieval and ranking, long-horizon LLM agents,
-                    agent memory and context management, and representation learning. I am also interested in
-                    VLA robot learning, reinforcement learning, PPO, and GRPO.
+                    and <a href="https://github.com/strands-agents" target="_blank">Strands Agents</a>.
                 </p>
                 <ul class="author__urls">
                     <li><a href="https://scholar.google.com/citations?user=05Ff7hcAAAAJ" target="_blank">Google Scholar</a></li>
@@ -109,6 +90,37 @@
                     <li><a href="https://www.amazon.science/author/sungyeon-kim" target="_blank">Amazon Science</a></li>
                     <li><a href="mailto:ksy9597@gmail.com">ksy9597@gmail.com</a></li>
                 </ul>
+                <details class="hero-bio">
+                    <summary>More about me</summary>
+                    <p>
+                        I received my Ph.D. in Computer Science and Engineering from
+                        <a href="https://www.postech.ac.kr/eng/" target="_blank">POSTECH</a>,
+                        advised by Prof. <a href="http://cvlab.postech.ac.kr/~suhakwak/" target="_blank">Suha Kwak</a>.
+                        During my Ph.D., I collaborated with <a href="https://www.di.ens.fr/~laptev/" target="_blank">Ivan Laptev</a>.
+                        I also interned under and closely worked with <a href="https://de3ug.github.io/" target="_blank">Douglas Gray</a>
+                        at Amazon.
+                    </p>
+                    <p>
+                        At AWS, I lead the training and development of
+                        <a href="https://strandsagents.com/blog/introducing-strands-decider-v2/" target="_blank">Strands Decider v2</a>,
+                        open, calibrated decision models for agents.
+                        I also contributed
+                        <a href="https://aws.amazon.com/blogs/machine-learning/multimodal-evaluators-mllm-as-a-judge-for-image-to-text-tasks-in-strands-evals/" target="_blank">Multimodal Evaluators</a>
+                        to Strands Evals.
+                        Previously at Amazon Core Search, I contributed to
+                        <a href="https://www.aboutamazon.com/news/retail/search-image-amazon-lens-live-shopping-rufus" target="_blank">Amazon Lens Live</a>
+                        through multimodal retrieval, result verification, and MLLM-based re-ranking. During my internship,
+                        I developed <a href="https://arxiv.org/abs/2503.19868" target="_blank">GENIUS</a>, a generative retrieval
+                        framework for universal multimodal search.
+                    </p>
+                    <p>
+                        My goal is to build practical AI systems that are useful and reliable in real-world settings.
+                        My research focuses on reliable agentic AI systems, agent evaluation, agentic retrieval,
+                        multimodal retrieval, MLLM-based retrieval and ranking, long-horizon LLM agents,
+                        agent memory and context management, and representation learning. I am also interested in
+                        VLA robot learning, reinforcement learning, PPO, and GRPO.
+                    </p>
+                </details>
             </section>
 
             <section id="technical-blog">
@@ -588,6 +600,6 @@
         <span>&copy; 2026 Sungyeon Kim</span><a href="#page-top">Back to top <span aria-hidden="true">&#8593;</span></a>
     </footer>
 
-    <script src="js/homepage.js" defer></script>
+    <script src="js/homepage.js?v=20261231" defer></script>
 </body>
 </html>

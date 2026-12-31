@@ -20,11 +20,27 @@
   });
 
   const links = [...document.querySelectorAll('.visible-links a[href^="#"]')];
-  const targets = links.map(link => document.querySelector(link.hash)).filter(Boolean);
+  const hashes = new Set(links.map(link => link.hash));
+  const targets = [...document.querySelectorAll('main > section[id]')]
+    .filter(section => hashes.has(`#${section.id}`));
+  const menu = document.querySelector('.nav-more');
+
+  menu.addEventListener('click', event => {
+    if (event.target.closest('a')) menu.open = false;
+  });
+  document.addEventListener('click', event => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
 
   function updateNavigation() {
-    const threshold = document.getElementById('masthead').offsetHeight + 96;
-    let active = targets[0];
+    const threshold = Number.parseFloat(getComputedStyle(targets[0]).scrollMarginTop) + 8;
+    let active;
     for (const target of targets) {
       if (target.getBoundingClientRect().top <= threshold) active = target;
     }
