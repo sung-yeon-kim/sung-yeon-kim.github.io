@@ -24,21 +24,6 @@
   const targets = [...document.querySelectorAll('main > [id]')]
     .filter(section => hashes.has(`#${section.id}`));
   const menu = document.querySelector('.nav-more');
-  const publications = document.getElementById('publications');
-
-  function openPublications(hash) {
-    if (hash === '#publications' || hash === '#preprints') publications.open = true;
-  }
-
-  openPublications(window.location.hash);
-  window.addEventListener('hashchange', () => openPublications(window.location.hash));
-  document.addEventListener('click', event => {
-    const link = event.target.closest('a[href="#publications"], a[href="#preprints"]');
-    if (link && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-      openPublications(link.hash);
-    }
-  });
-
   menu.addEventListener('click', event => {
     if (event.target.closest('a')) menu.open = false;
   });
@@ -53,6 +38,7 @@
   });
 
   function updateNavigation() {
+    if (!targets.length) return;
     const threshold = Number.parseFloat(getComputedStyle(targets[0]).scrollMarginTop) + 8;
     let active;
     for (const target of targets) {

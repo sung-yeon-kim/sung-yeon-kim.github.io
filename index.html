@@ -19,6 +19,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap" rel="stylesheet">
 
     <script>
+        if (location.hash === '#publications' || location.hash === '#preprints') {
+            location.replace('publications.html' + (location.hash === '#preprints' ? '#preprints' : ''));
+        }
+    </script>
+
+    <script>
         try {
             const savedTheme = localStorage.getItem('theme');
             const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -27,7 +33,7 @@
     </script>
 
     <!-- Bump the asset version when the homepage CSS or JavaScript changes. -->
-    <link href="css/main.css?v=20261231c" rel="stylesheet" />
+    <link href="css/main.css?v=20261231d" rel="stylesheet" />
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -39,9 +45,9 @@
             <div class="masthead__menu">
                 <nav aria-label="Main navigation">
                     <ul class="visible-links">
-                        <li><a href="#technical-blog">Writing</a></li>
+                        <li><a href="#technical-blog">Articles</a></li>
                         <li><a href="#products">Products</a></li>
-                        <li><a href="#publications">Publications</a></li>
+                        <li><a href="publications.html">Publications</a></li>
                         <li><a href="Sungyeon_CV.pdf">CV</a></li>
                         <li>
                             <details class="nav-more">
@@ -172,11 +178,11 @@
                         </div>
                     </li>
                 </ul>
-                <a class="all-publications-link" href="#publications">All publications <span aria-hidden="true">&darr;</span></a>
+                <a class="all-publications-link" href="publications.html">All publications <span aria-hidden="true">&rarr;</span></a>
             </section>
 
             <section id="technical-blog">
-                <h2>Writing</h2>
+                <h2>Articles</h2>
                 <ul class="writing-list">
                     <li class="writing-entry">
                         <div class="pub-body">
@@ -346,230 +352,6 @@
                 </ul>
             </section>
 
-            <!-- Publications -->
-            <details id="publications" class="publications-disclosure">
-                <summary><h2>Publications</h2></summary>
-                <p class="pub-group-title">International Conference</p>
-                <ul class="publication-list">
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/aaai_27_context_bookmarking.png" alt="Context Bookmarking: irrecoverable vs recoverable context compression">
-                        <div class="pub-body">
-                            <span class="pub-title"><a href="https://arxiv.org/abs/2612.12493" target="_blank">Recoverable Context Compression for Long-Horizon LLM Agents</a></span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>*, Kevin Cheang*, Murali Krishna Ramanathan, Anoop Deoras</div>
-                            <div class="pub-badges"><span class="pub-venue">AAAI 2027</span><span class="pub-note">* Equal contribution</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2612.12493" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="publications/bibtex/aaai_27_context_bookmarking.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/preprint_retina.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title"><a href="https://arxiv.org/abs/2511.22843" target="_blank">Breaking the Visual Shortcuts in Multimodal Knowledge-Based Retrieval</a></span>
-                            <div class="pub-authors">Dosung Lee, Sangwon Jung, Boyoung Kim, Minyoung Kim, <span class="me">Sungyeon Kim</span>, Junyoung Sung, Paul Hongsuck Seo</div>
-                            <div class="pub-badges"><span class="pub-venue">EACL 2027 Findings</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2511.22843" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="publications/bibtex/eacl_27_retina.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr_25_genius.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title"><a href="project_pages/GENIUS/index.html" target="_blank">GENIUS: A Generative Framework for Universal Multimodal Search</a></span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Xinliang Zhu, Xiaofan Lin, Muhammet Bastan, Douglas Gray, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2025</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2503.19868" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://www.amazon.science/publications/genius-a-generative-framework-for-universal-multimodal-search" target="_blank"><i class="fab fa-amazon"></i> Amazon Science</a>
-                                <a href="https://github.com/sung-yeon-kim/GENIUS-CVPR25" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="project_pages/GENIUS/index.html" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/cvpr_25_genius.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr25_video.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Learning Audio-guided Video Representation with Gated Attention for Video-Text Retrieval</span>
-                            <div class="pub-authors">Boseung Jeong, Jicheol Park, <span class="me">Sungyeon Kim</span>, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2025</span><span class="pub-note">Oral · 3.3%</span></div>
-                            <div class="pub-links">
-                                <a href="https://www.arxiv.org/abs/2504.02397" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="publications/bibtex/cvpr_25_video.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/eccv2024_radapter.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Efficient and Versatile Robust Fine-Tuning of Zero-shot Models</span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Boseung Jeong, Donghyun Kim, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">ECCV 2024</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2408.05749" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://cvlab.postech.ac.kr/research/R-Adapter/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/eccv_24.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/eccv2024_frest.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">FREST: Improving Robustness of Semantic Segmentation via Source-free Domain Adaptation with Feature Restoration</span>
-                            <div class="pub-authors">Sohyun Lee, Namyup Kim, <span class="me">Sungyeon Kim</span>, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">ECCV 2024</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2407.13437" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://sohyun-l.github.io/frest/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/eccv_24.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/iccv2023_promptstyler.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">PromptStyler: Prompt-driven Style Generation for Source-free Domain Generalization</span>
-                            <div class="pub-authors">Junhyeong Cho, Gilhyun Nam, <span class="me">Sungyeon Kim</span>, Hunmin Yang, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">ICCV 2023</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2307.15199" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://promptstyler.github.io" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/iccv_23.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr2023_hier.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">HIER: Metric Learning Beyond Class Labels via Hierarchical Regularization</span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Boseung Jeong, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2023</span><span class="pub-note">Qualcomm Fellowship Finalist</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2212.14258" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/sung-yeon-kim/HIER-CVPR23" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="http://cvlab.postech.ac.kr/research/HIER/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/cvpr_23.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/eccv2022x.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Cross-Domain Ensemble Distillation for Domain Generalization</span>
-                            <div class="pub-authors">Kyungmoon Lee, <span class="me">Sungyeon Kim</span>, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">ECCV 2022</span></div>
-                            <div class="pub-links">
-                                <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136850001.pdf" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/leekyungmoon/XDED" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="publications/bibtex/eccv_22_cross.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/eccv2022l.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Combating Label Distribution Shift for Active Domain Adaptation</span>
-                            <div class="pub-authors">Sehyun Hwang, Sohyun Lee, <span class="me">Sungyeon Kim</span>, Jungseul Ok, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">ECCV 2022</span><span class="pub-note">IPIU / BK21 Best Paper</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2208.06604" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/sehyun03/ADA-label-distribution-matching" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="publications/bibtex/eccv_22_active.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr2022_stml.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Self-Taught Metric Learning without Labels</span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Dongwon Kim, Minsu Cho, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2022</span><span class="pub-note">BK21 Best Paper</span></div>
-                            <div class="pub-links">
-                                <a href="http://arxiv.org/abs/2205.01903" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/sung-yeon-kim/STML-CVPR22" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="http://cvlab.postech.ac.kr/research/STML/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/cvpr_22.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr2021.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Embedding Transfer with Label Relaxation for Improved Metric Learning</span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Dongwon Kim, Minsu Cho, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2021</span><span class="pub-note">BK21 / IPIU Best Paper</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2103.14908" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/sung-yeon-kim/LabelRelaxation-CVPR21" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="http://cvlab.postech.ac.kr/research/EmbeddingTransfer/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/cvpr_21.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr_20.gif" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Proxy Anchor Loss for Deep Metric Learning</span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Dongwon Kim, Minsu Cho, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2020</span><span class="pub-note">670+ citations</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2003.13911" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/sung-yeon-kim/Proxy-Anchor-CVPR2020" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="http://cvlab.postech.ac.kr/research/ProxyAnchor/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/cvpr_20.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/cvpr2019m.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title">Deep Metric Learning Beyond Binary Supervision</span>
-                            <div class="pub-authors"><span class="me">Sungyeon Kim</span>, Minkyo Seo, Ivan Laptev, Minsu Cho, Suha Kwak</div>
-                            <div class="pub-badges"><span class="pub-venue">CVPR 2019</span><span class="pub-note">Oral · 5.58% · 140+ citations</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/1904.09626" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/sung-yeon-kim/Beyond-Binary-Supervision-CVPR19" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="http://cvlab.postech.ac.kr/research/BeyondBinary/" target="_blank"><i class="fas fa-briefcase"></i> Project Page</a>
-                                <a href="publications/bibtex/cvpr_19.html" target="_blank"><i class="fas fa-book-open"></i> Bibtex</a>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-
-                <p class="pub-group-title" id="preprints">Preprint</p>
-                <ul class="publication-list">
-                    <li class="publication">
-                        <img class="pub-thumb" src="publications/thumbnails/preprint_structrl.png" alt="">
-                        <div class="pub-body">
-                            <span class="pub-title"><a href="https://arxiv.org/abs/2609.36352" target="_blank">StructRL: Online Structured Reinforcement Learning for Long-Horizon Vision-Language-Action Tasks</a></span>
-                            <div class="pub-authors">Ziyi Yin, Sangmin Woo, Kang Zhou, <span class="me">Sungyeon Kim</span>, Aosong Feng, Haibo Ding, Jun Huan</div>
-                            <div class="pub-badges"><span class="pub-archive">arXiv 2026</span></div>
-                            <div class="pub-links">
-                                <a href="https://arxiv.org/abs/2609.36352" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>
-                                <a href="https://github.com/amazon-science/StructRL" target="_blank"><i class="fab fa-github"></i> Code</a>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </details>
-
             <!-- Education -->
             <section id="education">
                 <h2>Education</h2>
@@ -634,6 +416,6 @@
         <span>&copy; 2026 Sungyeon Kim</span><a href="#page-top">Back to top <span aria-hidden="true">&#8593;</span></a>
     </footer>
 
-    <script src="js/homepage.js?v=20261231c" defer></script>
+    <script src="js/homepage.js?v=20261231d" defer></script>
 </body>
 </html>
