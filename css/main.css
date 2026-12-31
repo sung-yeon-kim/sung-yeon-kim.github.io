@@ -195,6 +195,15 @@ img { max-width: 100%; }
   font-size: .88rem;
 }
 
+/* Selected work */
+#selected-work h2 { margin-bottom: .75rem; }
+.selected-work-list > .publication { align-items: center; }
+.selected-work-list > .publication:first-child { padding-top: .45rem; }
+.selected-work-list .pub-title { margin-top: 0; }
+.selected-work-list .pub-badges { margin-bottom: 0; }
+.selected-work-description { margin: 0 0 .35rem; font-size: .9rem; line-height: 1.5; }
+.all-publications-link { display: inline-block; margin-top: .15rem; font-size: .87rem; font-weight: 500; }
+
 /* Writing */
 .writing-list, .blog-series-list, .publication-list { list-style: none; margin: 0; padding: 0; }
 .writing-entry { padding: 1.15rem 0; border-bottom: 1px solid var(--border); }
