@@ -6,11 +6,10 @@
   function setTheme(theme) {
     const dark = theme === 'dark';
     root.dataset.theme = theme;
-    document.body.classList.toggle('dark-mode', dark);
     toggle.setAttribute('aria-pressed', String(dark));
     toggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} mode`);
     toggle.innerHTML = `<i class="fas fa-${dark ? 'sun' : 'moon'}" aria-hidden="true"></i>`;
-    themeColor.setAttribute('content', dark ? '#101a18' : '#f7f6f2');
+    themeColor.setAttribute('content', getComputedStyle(root).getPropertyValue('--bg').trim());
   }
 
   setTheme(root.dataset.theme || 'light');
@@ -35,9 +34,6 @@
       if (current) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
-    const range = root.scrollHeight - window.innerHeight;
-    const progress = range > 0 ? Math.min(1, Math.max(0, window.scrollY / range)) : 0;
-    root.style.setProperty('--scroll-progress', progress);
   }
 
   let scheduled = false;
